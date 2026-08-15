@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>ShopAI</title>
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+<body>
+<div class="app">
+    <header>
+        <div class="logo">
+
+            <i class="fa-solid fa-store"></i>
+
+            <span>ShopAI</span>
+
+        </div>
+        <div class="header-icons">
+
+            <i class="fa-regular fa-heart"></i>
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+        </div>
+
+    </header>
+    <main>
+        <section class="welcome">
+        </section>
+
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search using natural language..."
+            >
+
+            <button onclick="searchProducts()">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </section>
+
+
+        
+
+        <section class="examples">
+
+            <h3>Trending Searches</h3>
+
+            <button
+                onclick="setQuery('Show me running shoes under ₹5000 suitable for beginners')"
+            >
+                👟 Running Shoes under ₹5000
+            </button>
+
+
+            <button
+                onclick="setQuery('Need lightweight running shoes')"
+            >
+                👟 Lightweight Shoes
+            </button>
+
+
+            <button
+                onclick="setQuery('Best laptop under ₹60000')"
+            >
+                💻 Laptop under ₹60000
+            </button>
+
+
+            <button
+                onclick="setQuery('Headphones for gym under ₹2000')"
+            >
+                🎧 Gym Headphones
+            </button>
+
+
+            <button
+                onclick="setQuery('Show me dresses under ₹3000')"
+            >
+                👗 Dresses under ₹3000
+            </button>
+
+
+            <button
+                onclick="setQuery('Show me toys for kids under ₹1500')"
+            >
+                🧸 Toys under ₹1500
+            </button>
+
+
+            <button
+                onclick="setQuery('Show me watches under ₹5000')"
+            >
+                ⌚ Watches under ₹5000
+            </button>
+
+        </section>
+
+
+        
+
+        <section
+            id="aiBox"
+            class="ai-box"
+        >
+
+        </section>
+
+
+       
+        <section
+            id="results"
+            class="results"
+        >
+
+        </section>
+
+
+      
+
+        <section
+            id="productDetails"
+            class="product-details"
+        >
+
+        </section>
+
+    </main>
+
+</div>
+<nav class="bottom-nav">
+
+    <div class="active">
+
+        <i class="fa-solid fa-house"></i>
+
+        <span>Home</span>
+
+    </div>
+
+
+    <div>
+
+        <i class="fa-solid fa-layer-group"></i>
+
+        <span>Categories</span>
+
+    </div>
+
+
+    <div>
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span>Cart</span>
+
+    </div>
+
+
+    <div>
+
+        <i class="fa-regular fa-heart"></i>
+
+        <span>Wishlist</span>
+
+    </div>
+
+
+    <div>
+
+        <i class="fa-regular fa-user"></i>
+
+        <span>Profile</span>
+
+    </div>
+
+</nav>
+
+
+
+<script src="products.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
